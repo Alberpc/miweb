@@ -40,23 +40,29 @@
                     (publicadas el 27-sep). "Servicios" sigue bajando a la
                     seccion de la home; el panel se abre con hover y con
                     foco (teclado). En movil van como subenlaces. -#}
+                {#- [3-dic-2026] "Soluciones" agrupado por el problema que
+                    reconoce el gerente (captacion y seguimiento / operaciones
+                    internas). Diseno web sale del desplegable a enlace propio:
+                    es otro comprador y tiene precios publicados. -#}
                 <div class="nav-item-sub">
-                    <a href="/sistemas-a-medida/" class="nav-link{% if paginaActual == "servicios" %} current{% endif %}">Sistemas a medida</a>
+                    <a href="/sistemas-a-medida/" class="nav-link{% if paginaActual == "servicios" %} current{% endif %}">Soluciones</a>
                     <div class="nav-sub">
-                        <a href="/sistemas-a-medida/" class="nav-sub-link">Todas las piezas</a>
-                        <a href="/agentes-ia/" class="nav-sub-link">Agentes de IA</a>
-                        <a href="/automatizacion-procesos/" class="nav-sub-link">Automatización de procesos</a>
+                        <span class="nav-sub-grupo">Captación y seguimiento</span>
                         <a href="/no-perder-clientes/" class="nav-sub-link">CRM y seguimiento</a>
-                        <a href="/diseno-web/" class="nav-sub-link">Web que capta</a>
+                        <a href="/agentes-ia/" class="nav-sub-link">Agentes de IA</a>
+                        <span class="nav-sub-grupo">Operaciones internas</span>
+                        <a href="/automatizacion-procesos/" class="nav-sub-link">Automatización de procesos</a>
                         <a href="/sistemas-a-medida/#apps" class="nav-sub-link">Apps y paneles a medida</a>
+                        <a href="/sistemas-a-medida/" class="nav-sub-link nav-sub-link--todo">Ver todo lo que monto</a>
                     </div>
                 </div>
+                <a href="/diseno-web/" class="nav-link{% if paginaActual == "web" %} current{% endif %}">Diseño web</a>
                 {#- [26-sep-2026] "Consultoria" sustituye a "Como Empezar": la
                     oferta es consultoria (DAI360) + implementacion (los
                     servicios), y "consultoria de IA" se busca; "diagnostico
                     operativo", no. Sale "Contacto": el boton de la home pasa
                     a ser "Hablemos" -> #contacto y el enlace lo duplicaba. -#}
-                <a href="/diagnostico-operativo/" class="nav-link{% if paginaActual == "consultoria" %} current{% endif %}">Consultoría DAI360</a>
+                <a href="/diagnostico-operativo/" class="nav-link{% if paginaActual == "consultoria" %} current{% endif %}">Consultoría IA</a>
                 <a href="/#caso-real" class="nav-link">Casos</a>
                 <a href="{{ raiz }}#sobre-mi" class="nav-link{% if paginaActual == "sobre-mi" %} current{% endif %}">Sobre mí</a>
                 <a href="{{ navBlogHref | default("/blog/") }}" class="nav-link{% if paginaActual == "blog" %} current{% endif %}">Blog</a>
@@ -70,13 +76,15 @@
             </button>
         </div>
         <div class="nav-mobile" id="nav-mobile">
-            <a href="/sistemas-a-medida/" class="nav-mobile-link">Sistemas a medida</a>
-            <a href="/agentes-ia/" class="nav-mobile-link nav-mobile-sublink">Agentes de IA</a>
-            <a href="/automatizacion-procesos/" class="nav-mobile-link nav-mobile-sublink">Automatización de procesos</a>
+            <a href="/sistemas-a-medida/" class="nav-mobile-link">Soluciones</a>
+            <span class="nav-mobile-grupo">Captación y seguimiento</span>
             <a href="/no-perder-clientes/" class="nav-mobile-link nav-mobile-sublink">CRM y seguimiento</a>
-            <a href="/diseno-web/" class="nav-mobile-link nav-mobile-sublink">Web que capta</a>
+            <a href="/agentes-ia/" class="nav-mobile-link nav-mobile-sublink">Agentes de IA</a>
+            <span class="nav-mobile-grupo">Operaciones internas</span>
+            <a href="/automatizacion-procesos/" class="nav-mobile-link nav-mobile-sublink">Automatización de procesos</a>
             <a href="/sistemas-a-medida/#apps" class="nav-mobile-link nav-mobile-sublink">Apps y paneles a medida</a>
-            <a href="/diagnostico-operativo/" class="nav-mobile-link">Consultoría DAI360</a>
+            <a href="/diseno-web/" class="nav-mobile-link">Diseño web</a>
+            <a href="/diagnostico-operativo/" class="nav-mobile-link">Consultoría IA</a>
             <a href="/#caso-real" class="nav-mobile-link">Casos</a>
             <a href="{{ raiz }}#sobre-mi" class="nav-mobile-link">Sobre mí</a>
             <a href="{{ navBlogHref | default("/blog/") }}" class="nav-mobile-link">Blog</a>

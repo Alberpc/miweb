@@ -145,6 +145,15 @@
 .nav-sub-link::after { content: '↗'; font-size: 16px; opacity: 0.5; transition: opacity var(--motion-fast); }
 .nav-sub-link:hover { background: var(--night-800); }
 .nav-sub-link:hover::after { opacity: 1; color: var(--menta); }
+/* Encabezado de grupo dentro del desplegable: etiqueta, no enlace */
+.nav-sub-grupo {
+    padding: 14px 20px 6px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--on-night-soft);
+}
+.nav-sub-link--todo { border-top: 1px solid var(--night-600); color: var(--on-night-soft); }
 
 /* ── CTA: delineada, flecha que se desplaza ─────────────────── */
 .nav-btn {
@@ -221,6 +230,13 @@
     font-size: 26px;
     letter-spacing: -0.02em;
     border-bottom: 1px solid var(--night-600);
+}
+.nav-mobile-grupo {
+    padding: 14px 0 4px 20px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--on-night-soft);
 }
 .nav-mobile-sublink {
     min-height: 48px;
