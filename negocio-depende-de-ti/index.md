@@ -44,7 +44,7 @@ La calidad está en tu cabeza. Revisas todo, corriges todo, y si no pasa por ti 
 
 Facturas que salen tarde, cobros que se olvidan, gastos que nadie controla. No es glamuroso y por eso siempre se deja para "cuando tenga un hueco" —que no llega—. Es la pérdida silenciosa: dinero que ya has ganado pero que no cobras a tiempo, o que se escapa sin que nadie lo vea. Un negocio con sistema tiene esta área automatizada: la factura se emite sola, el recordatorio de cobro se manda solo, y tú ves el estado de un vistazo.
 
-**4 de cada 4.** Las cuatro áreas comparten la misma cura: no es contratar ni comprar software, es **ordenar el proceso primero y automatizar después** lo que tenga reglas claras y se repita. (Marco de trabajo DAI360 — diagnóstico operativo por áreas.)
+**4 de cada 4.** Las cuatro áreas comparten la misma cura: no es contratar ni comprar software, es **ordenar el proceso primero y automatizar después** lo que tenga reglas claras y se repita. (Diagnóstico inicial por áreas.)
 
 Un negocio que depende del dueño no tiene un problema de esfuerzo. Tiene un problema de diseño.
 

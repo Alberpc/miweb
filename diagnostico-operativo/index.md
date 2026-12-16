@@ -2,9 +2,9 @@
 
 Audito las cuatro áreas de tu negocio y te enseño, con claridad, qué merece la pena arreglar primero.
 
-## DAI 360
+## Diagnóstico inicial
 
-Diagnóstico completo de tus procesos para escalar sin fricción. Este informe te guía paso a paso para optimizar, integrar y ejecutar.
+Qué está fallando en tu negocio, cuánto te cuesta y qué arreglar primero.
 
 Nombre del negocio
 
@@ -14,7 +14,7 @@ Auditoría de Alberto Pérez Cabrera
 
 ### _1º_ Auditoría de Área
 
-Auditoría de los 4 ejes operativos: marketing, ventas, operaciones y delivery. Mapa visual de flujos actuales.
+Auditoría de los 4 ejes operativos: marketing, ventas, operaciones y entrega. Mapa visual de flujos actuales.
 
 ### _2º_ Detección de Oportunidades
 
@@ -46,7 +46,7 @@ Baja
 
 Alta
 
-Cerebro operativo (CRM)
+Todos tus clientes en un sitio (CRM)
 
 Administración
 
@@ -58,13 +58,13 @@ Media
 
 Media
 
-### _3º_ Roadmap Técnico
+### _3º_ Plan por fases
 
 El plan de integraciones y mejoras, priorizado por impacto y facilidad. Empieza por lo que antes devuelve.
 
 FasePrioridadQué incluyeCuándo
 
-Fase 0 · Quick wins
+Fase 0 · Lo primero
 
 Primero
 
@@ -90,7 +90,7 @@ CRM central sincronizado con agenda y facturación
 
 ## El negocio funciona, pero cuesta más de lo que debería.
 
-Si te reconoces en alguna de estas, el DAI360 está pensado exactamente para ti.
+Si te reconoces en alguna de estas, el diagnóstico inicial está pensado exactamente para ti.
 
 «No me da la vida» El día se te va en tareas que aburren: pasar datos, responder lo mismo mil veces, perseguir clientes. Y lo importante siempre queda para mañana.
 
@@ -148,7 +148,7 @@ Funciona, perotodo a mano
 
 ### Ves dónde se atasca.Tus procesos, dibujados.
 
-Dibujo cómo fluye el trabajo en tu negocio, paso a paso (un diagrama BPM: el "plano" de tu empresa). Ahí los cuellos de botella saltan a la vista — hasta para ti.
+Dibujo paso a paso cómo fluye el trabajo en tu negocio y se ve a simple vista dónde se atasca.
 
 03
 
@@ -240,9 +240,9 @@ Lo que pagaste por el diagnóstico _se descuenta íntegro_ de la implementación
 
 ### ¿Qué es exactamente un diagnóstico operativo y qué me llevo al final?
 
-Un diagnóstico operativo es un análisis completo de tu negocio **antes de tocar nada**. En el DAI360 audito las cuatro áreas que tiene toda empresa: marketing, ventas, entrega y administración. Al terminar te llevas cuatro cosas concretas: el estado real de cada área, el mapa de tus procesos dibujado paso a paso, la lista de oportunidades clasificadas por impacto y dificultad, y un roadmap por fases empezando por las victorias rápidas. Es un plan que puedes ejecutar con quien quieras, conmigo o sin mí.
+Un diagnóstico operativo es un análisis completo de tu negocio **antes de tocar nada**. En el diagnóstico inicial audito las cuatro áreas que tiene toda empresa: marketing, ventas, entrega y administración. Al terminar te llevas cuatro cosas concretas: el estado real de cada área, el mapa de tus procesos dibujado paso a paso, la lista de oportunidades clasificadas por impacto y dificultad, y un roadmap por fases empezando por las victorias rápidas. Es un plan que puedes ejecutar con quien quieras, conmigo o sin mí.
 
-### ¿Cuánto cuesta el diagnóstico DAI360?
+### ¿Cuánto cuesta el diagnóstico inicial?
 
 Parte de **990€**, precio de lanzamiento para los primeros clientes, con precio cerrado que te confirmo antes de empezar según el tamaño de tu negocio: no es lo mismo revisar un despacho de 3 personas que una empresa de 30. Lo sabes antes de decidir, no después. Y si tras el diagnóstico decides que yo implemente las mejoras, lo que pagaste **se descuenta íntegro** del proyecto. O te llevas un plan que vale su precio, o recuperas lo que pagaste.
 
@@ -256,7 +256,7 @@ Entre **una y dos semanas** desde que arrancamos hasta que te siento delante del
 
 ### Ya contraté una agencia y compré un CRM, y no funcionó. ¿Por qué esto sí?
 
-Porque tu CRM probablemente no era el problema. Lo habitual es que una agencia te monte lo que has pedido y se vaya, y a los tres meses el cuello de botella aparece en otra área donde ya no hay nadie. Nadie miró cómo encajaban las piezas antes de instalar la primera. El DAI360 analiza **las cuatro áreas antes de proponer nada**. A veces la conclusión es que no necesitas un CRM nuevo, sino usar bien el que ya tienes.
+Porque tu CRM probablemente no era el problema. Lo habitual es que una agencia te monte lo que has pedido y se vaya, y a los tres meses el cuello de botella aparece en otra área donde ya no hay nadie. Nadie miró cómo encajaban las piezas antes de instalar la primera. El diagnóstico inicial analiza **las cuatro áreas antes de proponer nada**. A veces la conclusión es que no necesitas un CRM nuevo, sino usar bien el que ya tienes.
 
 ### ¿Mi empresa es demasiado pequeña para un diagnóstico así?
 
@@ -268,7 +268,7 @@ No pasa nada. El plan es tuyo y puedes ejecutarlo con quien quieras, o guardarlo
 
 ### ¿Necesito saber de tecnología o de inteligencia artificial?
 
-Cero. El DAI360 existe precisamente para que **no tengas que entenderla**. Yo la entiendo por ti y te la traduzco a decisiones de negocio: cuánto tiempo pierdes aquí, cuánto dinero se te escapa allá, y qué merece la pena arreglar primero. Tú solo tienes que conocer tu empresa, que ya la conoces. Si algún consultor te llena una reunión de palabros, no es que sepa más: es que no sabe explicarlo.
+Cero. El diagnóstico inicial existe precisamente para que **no tengas que entenderla**. Yo la entiendo por ti y te la traduzco a decisiones de negocio: cuánto tiempo pierdes aquí, cuánto dinero se te escapa allá, y qué merece la pena arreglar primero. Tú solo tienes que conocer tu empresa, que ya la conoces. Si algún consultor te llena una reunión de palabros, no es que sepa más: es que no sabe explicarlo.
 
 ### ¿Vas a acabar vendiéndome una automatización que no necesito?
 
@@ -280,4 +280,4 @@ Se queda donde tiene que estar. Durante el diagnóstico trabajo con **tus proces
 
 ## ¿Vemos dónde está perdiendo tu negocio?
 
-Cuéntame tu caso y te digo si el DAI360 tiene sentido para ti. Si no lo tiene, también te lo digo.
+Cuéntame tu caso y te digo si el diagnóstico inicial tiene sentido para ti. Si no lo tiene, también te lo digo.

@@ -1,6 +1,6 @@
 # Automatización de procesos: el trabajo repetitivo, hecho solo.
 
-La automatización de procesos es eso: que las tareas que hoy hace una persona las haga una máquina, en segundos, sin errores y a cualquier hora. La monto con las herramientas que ya usas, para que tu equipo, y tú, dediquéis ese tiempo a lo que hace crecer el negocio.
+La automatización de procesos es eso: que las tareas que hoy hace una persona las haga una máquina, en segundos, sin errores de copia y a cualquier hora. La monto con las herramientas que ya usas, para que tu equipo, y tú, dediquéis ese tiempo a lo que hace crecer el negocio.
 
 ## Tu equipo trabaja mucho. Y parte de ese trabajo no necesita a una persona.
 
@@ -130,7 +130,7 @@ Cuando entra un cliente o un pedido, su ficha, su carpeta y sus tareas se crean 
 
 ### No es para ti si…
 
-- Tus procesos cambian cada semana: primero hay que ordenarlos, y para eso está el [diagnóstico DAI360](/diagnostico-operativo/).
+- Tus procesos cambian cada semana: primero hay que ordenarlos, y para eso está el [diagnóstico inicial](/diagnostico-operativo/).
 
 - Buscas un programa nuevo que lo haga todo: aquí se trabaja con lo que ya tienes.
 
@@ -160,7 +160,7 @@ Solo donde hace falta leer o redactar: sacar los datos de una factura en PDF, cl
 
 ### ¿Y si no sé qué automatizar primero?
 
-En la llamada lo vemos juntos: normalmente salta a la vista qué tarea come más horas. Si el problema es más de fondo y no sabes dónde está, para eso está el [diagnóstico DAI360](/diagnostico-operativo/).
+En la llamada lo vemos juntos: normalmente salta a la vista qué tarea come más horas. Si el problema es más de fondo y no sabes dónde está, para eso está el [diagnóstico inicial](/diagnostico-operativo/).
 
 ## Por si lo tuyo va por otro lado.
 
@@ -182,7 +182,7 @@ Ver servicio →
 
 Consultoría
 
-Diagnóstico DAI360
+Diagnóstico inicial
 
 Si sabes que algo falla pero no dónde.
 

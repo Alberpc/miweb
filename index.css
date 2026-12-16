@@ -289,6 +289,13 @@ h3 {
 @keyframes cinta { to { transform: translateX(-50%); } }
 
 /* ══ 01 PUNTO DE PARTIDA ════════════════════════════════════════ */
+.partida .titular, .puertas .titular {
+    font-size: clamp(1.375rem, 2.4vw, 2rem);
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+    max-width: 46ch;
+    text-wrap: pretty;
+}
 .partida-texto {
     display: grid;
     gap: var(--space-4);
@@ -986,7 +993,7 @@ h3 {
     background: var(--night-900);
     color: var(--on-night-body);
 }
-.pg-calc-form { padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-5); }
+.pg-calc-form { min-width: 0; padding: var(--space-7); display: flex; flex-direction: column; gap: var(--space-5); }
 .pg-calc-form h3 { font-family: var(--font-display); font-weight: 400; font-size: 1.8rem; letter-spacing: -0.03em; color: var(--on-night); }
 .pg-calc label { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--on-night-soft); }
 .pg-calc label output { color: var(--menta); font-size: 14px; }
@@ -1005,7 +1012,7 @@ h3 {
 .pg-calc-res em { font-style: normal; font-family: var(--font-mono); font-size: 12px; margin-top: 18px; opacity: 0.7; }
 
 .calc-home .pg-calc { margin-top: 0; }
-.pg-calc .text-link { color: var(--on-night); margin-top: auto; width: max-content; }
+.pg-calc .text-link { color: var(--on-night); margin-top: auto; width: max-content; max-width: 100%; }
 @media (max-width: 900px) { .calc-home .pg-calc { grid-template-columns: 1fr; } .calc-home { padding-bottom: var(--space-9); } }
 @media (max-width: 560px) { .calc-home .pg-calc-form, .calc-home .pg-calc-res { padding: var(--space-6) var(--space-5); } }
 .partida { padding-bottom: var(--space-9); }
@@ -1066,7 +1073,7 @@ h3 {
 .pieza-n { font-family: var(--font-mono); font-size: 12px; color: var(--on-night-mid); }
 .piezas a:hover .pieza-n, .piezas a:hover small { color: var(--negro); }
 .pieza-t { font-family: var(--font-display); font-size: clamp(1.35rem, 2vw, 1.75rem); letter-spacing: -0.025em; line-height: 1.1; }
-.pieza-t small { display: block; margin-top: 4px; font-family: var(--font-body); font-size: 14px; letter-spacing: 0; color: var(--on-night-soft); }
+.pieza-t small { display: block; line-height: 1.4; margin-top: 4px; font-family: var(--font-body); font-size: 14px; letter-spacing: 0; color: var(--on-night-soft); }
 .piezas i { font-style: normal; font-size: 22px; transition: transform var(--motion-base) var(--ease-standard); }
 .piezas a:hover i { transform: translate(4px, -4px); }
 .puerta-sistemas footer { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: auto; }

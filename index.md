@@ -205,7 +205,7 @@ Una web que capte, un agente que atienda o un proceso que se haga solo.
 
 Si algo no va bien y no sabes qu&eacute;
 
-### Diagn&oacute;stico operativo DAI360
+### Diagnóstico inicial
 
 C&oacute;mo llegan tus clientes, c&oacute;mo se cierran, c&oacute;mo entregas y c&oacute;mo lo llevas por dentro.
 
@@ -221,9 +221,9 @@ Precio de lanzamiento. Si luego implementamos las mejoras, se descuenta &iacute;
 
 ## Preguntas que me suelen hacer.
 
-¿Vas a acabar vendiéndome algo que no necesito?
+Ya probé una IA y tenía que revisarlo todo. ¿Por qué esto sería distinto?
 
-No. Si lo que te hace falta es cambiar un proceso o contratar a alguien, eso es lo que te voy a decir. Me pagas por saber qué pasa en tu negocio, no por comprarme herramientas. Prefiero decirte que no me necesitas y que me recomiendes.
+Porque antes de montarlo dejamos por escrito qué puede hacer la IA sola y qué no. Lo que no tenga claro te lo pasa a ti, no se lo inventa. Y se prueba con tus casos reales antes de encenderlo.
 
 ¿Qué garantías tengo de que funcione?
 
@@ -231,7 +231,7 @@ Mi trabajo no es entregarte código y marcharme. Te entrego el sistema funcionan
 
 ¿Cómo sé si una tarea de mi negocio se puede automatizar?
 
-Uso la Fórmula 4R: una tarea es buena candidata a automatizar si cumple cuatro cosas — Relevante (importa de verdad para el negocio), Repetitiva (la haces cada día o cada semana), con Reglas claras (sigue unos pasos fijos, no depende de tu intuición) y con Retorno (el tiempo que te ahorra supera el de montarla). Hay dos cosas que conviene NO automatizar todavía: procesos nuevos que aún no dominas (primero se ordenan a mano) y tareas donde un fallo dañaría tu marca, como publicar en redes, que siempre deben pasar por una revisión tuya.
+Primero miro si automatizar la tarea te ahorrará más tiempo del que cuesta ponerla en marcha. Uso la Fórmula 4R: una tarea es buena candidata a automatizar si cumple cuatro cosas — Relevante (importa de verdad para el negocio), Repetitiva (la haces cada día o cada semana), con Reglas claras (sigue unos pasos fijos, no depende de tu intuición) y con Retorno (el tiempo que te ahorra supera el de montarla). Hay dos cosas que conviene NO automatizar todavía: procesos nuevos que aún no dominas (primero se ordenan a mano) y tareas donde un fallo dañaría tu marca, como publicar en redes, que siempre deben pasar por una revisión tuya.
 
 ¿Para qué tipo de negocio es esto?
 
@@ -247,7 +247,7 @@ Cero. Tú me cuentas qué te agobia y yo me encargo de la parte técnica. Todo s
 
 ¿Por dónde empiezo si no sé qué necesito?
 
-Por el diagnóstico operativo DAI360. Miro tu negocio a fondo, te enseño con claridad dónde pierdes tiempo y dinero, y te doy un plan de qué arreglar primero. Cuesta desde 990€ y, si luego implementamos las mejoras, se descuenta del proyecto.
+Por el diagnóstico inicial. Miro tu negocio a fondo, te enseño con claridad dónde pierdes tiempo y dinero, y te doy un plan de qué arreglar primero. Cuesta desde 990€ y, si luego implementamos las mejoras, se descuenta del proyecto.
 
 ¿Cuánto se tarda en dejarlo listo?
 

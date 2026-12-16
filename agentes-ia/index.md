@@ -1,6 +1,6 @@
 # Agentes de IA que atienden a tus clientes cuando tú no puedes.
 
-Cualifican y venden en Instagram y WhatsApp, atienden a tus clientes en la web y responden a tu equipo con tus documentos: agentes de IA para empresas que trabajan con los datos de tu negocio. Tú te quedas con las conversaciones que importan.
+Contestan en Instagram, WhatsApp y tu web con los datos de tu negocio. Y cuando no saben algo, te lo pasan.
 
 ## Te escriben más de lo que puedes contestar.
 
@@ -198,7 +198,7 @@ Ver servicio →
 
 Consultoría
 
-Diagnóstico DAI360
+Diagnóstico inicial
 
 Si sabes que algo falla pero no dónde.
 
