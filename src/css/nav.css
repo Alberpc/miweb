@@ -262,7 +262,7 @@
 @media (max-width: 960px) {
     .nav-menu { display: none; }
     .nav-btn { margin-left: auto; }
-    .nav-burger { display: inline-flex; }
+    .nav-burger { display: inline-flex; flex-shrink: 0; }
 }
 @media (max-width: 520px) {
     .navbar { height: 64px; }
@@ -270,12 +270,20 @@
     .nav-container { gap: 16px; }
     .logo-marca { font-size: 26px; }
     .logo-sub { font-size: 9.5px; }
-    .nav-btn { padding: 0 12px; font-size: 13px; }
+    .nav-btn {
+        min-width: 0;
+        padding: 0 12px;
+        font-size: 13px;
+        line-height: 1.2;
+        text-align: center;
+        white-space: normal;
+    }
     .nav-btn .full-text { display: none; }
     .nav-btn .short-text { display: inline; }
 }
 @media (max-width: 380px) {
     .nav-btn { display: none; }
+    .nav-burger { margin-left: auto; }
 }
 
 /* Logo sin el corte de NOI (marca provisional "alber cabrera"). */
