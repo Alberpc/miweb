@@ -271,7 +271,7 @@
     .logo-marca { font-size: 26px; }
     .logo-sub { font-size: 9.5px; }
     .nav-btn {
-        min-width: 0;
+        min-width: min-content;
         padding: 0 12px;
         font-size: 13px;
         line-height: 1.2;
