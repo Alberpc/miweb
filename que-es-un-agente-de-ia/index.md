@@ -1,4 +1,4 @@
-# Qué es un agente de IA, para qué sirve y ejemplos
+# Qué es un agente de IA, cómo funciona y ejemplos
 
 Un agente de IA es un programa al que le das un objetivo y decide por sí mismo los pasos para cumplirlo. Lee lo que le llega, consulta la información de tu empresa, usa las herramientas que le conectas (correo, calendario, CRM, tienda online) y actúa. **Un chatbot responde. Un agente, además, hace cosas.**
 
@@ -6,7 +6,7 @@ Llevas meses oyendo hablar de agentes de IA. En LinkedIn, en webinars, en la pro
 
 Este artículo va de eso: qué es, en qué se diferencia de lo que ya conoces, cuatro usos concretos y, lo más importante, cuándo no lo necesitas.
 
-## ¿Qué es un agente de IA, explicado sin tecnicismos?
+## ¿Qué es un agente de IA y cómo funciona, sin tecnicismos?
 
 Piensa en una persona nueva que entra en tu equipo. Para que haga bien su trabajo necesita tres cosas: saber pensar, conocer cómo funciona tu empresa y tener acceso a las herramientas que usa el resto.
 
@@ -92,7 +92,7 @@ Nada de eso impide usarlo. Obliga a montarlo bien:
 
 - Revisar sus conversaciones, sobre todo las primeras semanas.
 
-Lo cuento con más detalle en [los riesgos de un chatbot con IA](/seguridad-chatbot-empresa/) y en [qué exige la ley de IA a tu chatbot](/ley-ia-chatbot-negocio/).
+Lo cuento con más detalle en [los riesgos de un chatbot con IA](/seguridad-chatbot-empresa/) y en [qué exige la ley de IA a tu chatbot](/ley-inteligencia-artificial/).
 
 ## ¿Cómo empezar con un agente de IA sin tirar el dinero?
 

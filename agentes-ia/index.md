@@ -160,7 +160,7 @@ Se le define qué puede responder y qué no. Si la pregunta se sale de lo que sa
 
 ### ¿Es legal usar un agente de IA con mis clientes?
 
-Sí, cumpliendo el Reglamento europeo de IA. Desde agosto de 2026 obliga a que la persona sepa que habla con una IA: los agentes que monto **lo avisan desde el primer mensaje** y, además, siempre dejan salida a un humano. Lo que no monto son usos de alto riesgo, como filtrar currículums o decidir sobre créditos. Si quieres el detalle, lo explico en [este artículo sobre la ley de IA y los chatbots](/ley-ia-chatbot-negocio/).
+Sí, cumpliendo el Reglamento europeo de IA. Desde agosto de 2026 obliga a que la persona sepa que habla con una IA: los agentes que monto **lo avisan desde el primer mensaje** y, además, siempre dejan salida a un humano. Lo que no monto son usos de alto riesgo, como filtrar currículums o decidir sobre créditos. Si quieres el detalle, lo explico en [este artículo sobre la ley de IA y los chatbots](/ley-inteligencia-artificial/).
 
 ### ¿Cuánto cuesta un agente de IA?
 

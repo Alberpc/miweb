@@ -1,16 +1,16 @@
-# SEO para IA (AEO): cómo aparecer en ChatGPT
+# GEO: qué es y cómo aparecer en ChatGPT (SEO para IA)
 
-Cada vez más gente pregunta directamente a ChatGPT, Claude o Perplexity en vez de navegar por Google: Gartner calcula que el tráfico tradicional de búsqueda podría caer un 25% en 2026 y más de un 50% en 2028. El SEO sigue importando, pero ya no basta: el nuevo objetivo es el AEO (Answer Engine Optimization), optimizar tu web para que la IA te lea, te entienda y te recomiende como respuesta.
+Cada vez más gente pregunta directamente a ChatGPT, Claude o Perplexity en vez de navegar por Google: Gartner calcula que el tráfico tradicional de búsqueda podría caer un 25% en 2026 y más de un 50% en 2028. El SEO sigue importando, pero ya no basta: el nuevo objetivo es el GEO (Generative Engine Optimization, también llamado SEO para IA): optimizar tu web para que la IA te lea, te entienda y te recomiende como respuesta.
 
-## ¿Por qué el SEO tradicional pierde fuerza?
+## ¿Qué es el GEO y por qué el SEO de siempre ya no basta?
 
 La forma en que buscamos información está cambiando de raíz. En lugar de escribir una consulta en Google y navegar entre varios resultados, cada vez más gente le pregunta directamente a un asistente de IA —ChatGPT, Claude, Perplexity— o se queda con el resumen que la propia IA genera dentro de Google, sin hacer clic en ningún enlace. Es lo que se conoce como _zero-click search_: distintos análisis sitúan ya en torno al 60% las búsquedas globales que no generan ninguna visita a una web, y hasta un 80-83% cuando la respuesta viene de un resumen de IA.
 
 Gartner, la consultora tecnológica, ha ido más lejos con una previsión concreta: el tráfico de búsqueda tradicional podría caer un **25% de aquí a 2026** a medida que los chatbots y agentes de IA asumen las consultas, y más de un **50% en 2028**. No es un hecho consumado, es una tendencia que ya se nota y que va a acelerarse.
 
-Esto no significa que el SEO haya muerto, pero sí que está perdiendo peso como única estrategia. El objetivo ya no es solo posicionar para que una persona haga clic en tu resultado: es posicionar para que una **inteligencia artificial recomiende tu página** cuando alguien le pregunta algo relacionado con lo que tú ofreces. A esa disciplina se le llama **AEO (Answer Engine Optimization)**, optimización para motores de respuesta.
+Esto no significa que el SEO haya muerto, pero sí que está perdiendo peso como única estrategia. El objetivo ya no es solo posicionar para que una persona haga clic en tu resultado: es posicionar para que una **inteligencia artificial recomiende tu página** cuando alguien le pregunta algo relacionado con lo que tú ofreces. A esa disciplina se le llama **GEO (Generative Engine Optimization)**, o SEO para IA. También verás el nombre AEO (Answer Engine Optimization): es lo mismo con otra etiqueta.
 
-La diferencia práctica es enorme. En el SEO clásico, tu web compite por aparecer en una lista de diez resultados. En el AEO, compites por ser _la_ fuente que la IA cita —o directamente la recomendación que da— cuando alguien pregunta "cuál es la mejor agencia de IA" o "cuál es la mejor peluquería de mi zona". Si no apareces ahí, es como si no existieras para ese usuario.
+La diferencia práctica es enorme. En el SEO clásico, tu web compite por aparecer en una lista de diez resultados. En el GEO, compites por ser _la_ fuente que la IA cita —o directamente la recomendación que da— cuando alguien pregunta "cuál es la mejor agencia de IA" o "cuál es la mejor peluquería de mi zona". Si no apareces ahí, es como si no existieras para ese usuario.
 
 ## ¿Qué son los AI Crawlers y por qué son tus nuevos clientes?
 
@@ -36,7 +36,7 @@ Cloudflare ha creado una herramienta pública y gratuita llamada **[isitagentrea
 
 El dato de Cloudflare Radar de arriba lo deja claro: la inmensa mayoría de webs de negocio no han tocado nada de esto. No es que estén todas a cero, pero sí muy lejos de estar preparadas: tienen bloqueado sin querer el acceso a estos bots, o su estructura de código es tan confusa que la IA no consigue entenderla. En cualquiera de los dos casos, el resultado es el mismo: esa web difícilmente va a aparecer recomendada en una conversación con IA, por muy buena que sea la empresa detrás.
 
-El trabajo de AEO consiste, en la práctica, en hacer los ajustes necesarios —tanto en el servidor como en el HTML y el CSS de la web— para subir esa puntuación: permitir el acceso a los bots correctos, estructurar el contenido de forma legible para una máquina y dar a la IA razones claras para citarte como la mejor opción cuando alguien pregunte por lo que tú ofreces.
+El trabajo de GEO consiste, en la práctica, en hacer los ajustes necesarios —tanto en el servidor como en el HTML y el CSS de la web— para subir esa puntuación: permitir el acceso a los bots correctos, estructurar el contenido de forma legible para una máquina y dar a la IA razones claras para citarte como la mejor opción cuando alguien pregunte por lo que tú ofreces.
 
 ## De la web de lectura a la web de agentes
 
@@ -68,9 +68,9 @@ Esto no es una moda pasajera de SEO. Es la misma lógica de siempre —que te en
 
 ## Preguntas frecuentes
 
-### ¿Qué es el AEO (Answer Engine Optimization)?
+### ¿Qué es el GEO (SEO para IA)?
 
-Es la evolución del SEO para un mundo donde la gente ya no navega, pregunta directamente a herramientas como ChatGPT, Claude, Perplexity o los resúmenes con IA de Google. En vez de optimizar para que un humano haga clic en tu resultado, el AEO optimiza tu web para que sea la IA quien te lea, entienda y recomiende como respuesta.
+Es la evolución del SEO para un mundo donde la gente ya no navega, pregunta directamente a herramientas como ChatGPT, Claude, Perplexity o los resúmenes con IA de Google. En vez de optimizar para que un humano haga clic en tu resultado, el GEO optimiza tu web para que sea la IA quien te lea, entienda y recomiende como respuesta.
 
 ### ¿Qué son los AI Crawlers y por qué me deberían importar?
 
@@ -86,4 +86,4 @@ Porque el hábito de búsqueda está cambiando: cada vez menos gente navega de r
 
 ### ¿El SEO tradicional ya no sirve de nada?
 
-El SEO sigue siendo necesario, pero ya no es suficiente por sí solo. Posicionar para que un humano haga clic en Google pierde peso frente a estar bien estructurado para que una IA te lea, te entienda y te cite como fuente. Lo sensato es trabajar ambos frentes: seguir cuidando el SEO clásico y añadir la capa de AEO.
+El SEO sigue siendo necesario, pero ya no es suficiente por sí solo. Posicionar para que un humano haga clic en Google pierde peso frente a estar bien estructurado para que una IA te lea, te entienda y te cite como fuente. Lo sensato es trabajar ambos frentes: seguir cuidando el SEO clásico y añadir la capa de GEO.

@@ -1,4 +1,4 @@
-# Automatizar el seguimiento de leads en clínicas
+# IA para clínicas: seguimiento de pacientes y leads
 
 Automatizar el seguimiento de leads en una clínica significa que el mensaje de bienvenida, la información de precios y los recordatorios de cita salgan solos en cuanto alguien pregunta, sin esperar a que recepción tenga un hueco. No hace falta un CRM desde el primer día: se empieza por el mensaje de bienvenida y los recordatorios, que es donde más leads se pierden por tardanza.
 

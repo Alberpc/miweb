@@ -14,22 +14,20 @@ Contacto: alberto@albercabrera.com · WhatsApp +34 685 546 948 · Reserva de lla
 
 ## Guías y artículos
 
-- [Qué es un agente de IA, para qué sirve y ejemplos](https://albercabrera.com/que-es-un-agente-de-ia/)
+- [Qué es un agente de IA, cómo funciona y ejemplos](https://albercabrera.com/que-es-un-agente-de-ia/)
 - [Riesgos de un chatbot para empresas: qué puede salir mal](https://albercabrera.com/seguridad-chatbot-empresa/)
-- [AI Act y chatbots: qué exige la ley de IA](https://albercabrera.com/ley-ia-chatbot-negocio/)
-- [SEO para IA (AEO): cómo aparecer en ChatGPT](https://albercabrera.com/aeo-seo-ia-visibilidad/)
+- [Ley de inteligencia artificial: qué exige a tu negocio](https://albercabrera.com/ley-inteligencia-artificial/)
+- [GEO: qué es el SEO para IA y cómo aparecer en ChatGPT](https://albercabrera.com/geo-seo/)
 - [Cómo automatizar mi negocio: por dónde empezar](https://albercabrera.com/automatizar-mi-negocio/)
-- [Por qué tu negocio depende de ti y no crece](https://albercabrera.com/negocio-depende-de-ti/)
+- [Cómo sistematizar un negocio para que funcione sin ti](https://albercabrera.com/sistematizar-un-negocio/)
 - [Checklist: ¿merece la pena automatizarlo?](https://albercabrera.com/recursos/checklist-automatizar/): herramienta gratuita para saber qué procesos automatizar y cuáles no, con la Fórmula 4R.
 - [Blog](https://albercabrera.com/blog/)
 
 ## Por sector
 
-- [Negocios locales](https://albercabrera.com/sistematizar-negocio-local/)
-- [Centros de formación](https://albercabrera.com/sistematizar-centro-formacion/)
-- [Clínicas](https://albercabrera.com/automatizar-leads-clinicas/)
-- [Inmobiliarias](https://albercabrera.com/automatizar-inmobiliaria/)
-- [Asesorías](https://albercabrera.com/automatizar-asesoria/)
+- [Clínicas](https://albercabrera.com/ia-para-clinicas/)
+- [Inmobiliarias](https://albercabrera.com/ia-para-inmobiliarias/)
+- [Asesorías](https://albercabrera.com/ia-para-asesorias/)
 
 ## Legal
 
