@@ -327,3 +327,14 @@ img, svg, video, canvas, iframe { max-width: 100%; }
    el tono para fondo OSCURO, y sobre el blanco de la seccion DAI se veia
    lavado — hubo que sobreescribirlo alli con --cobalt-600. En outline no
    hace falta la excepcion: el mismo boton vale en los dos fondos. */
+
+/* La pagina entera no se desplaza de lado en movil (visto en Android, sin
+   localizar la pieza que la ensanchaba). Las filas con scroll propio siguen
+   deslizando. Fuera de iOS a proposito: alli overflow en html corta los
+   elementos position:fixed (ver la nota de body). */
+@supports not (-webkit-touch-callout: none) {
+    @media (max-width: 960px) {
+        html { overflow-x: clip; touch-action: pan-y pinch-zoom; }
+        body { overflow-x: clip; }
+    }
+}
