@@ -849,6 +849,12 @@
     color: var(--ink);
 }
 .pg-hero h1 { font-size: clamp(3rem, 5.8vw, 5.8rem); }
+/* Movil: va DESPUES de la regla de arriba, que si no anulaba la del bloque
+   max-width:560px y dejaba el H1 a 48px. A 10.4vw cabe la palabra mas larga
+   ("Automatizacion") en una linea desde 360px. */
+@media (max-width: 560px) {
+    .pg-hero h1 { font-size: clamp(2rem, 10.4vw, 3.6rem); }
+}
 .pg-sec--crema .pg-tile:not([class*="pg-tile--"]),
 .pg-sec--crema .pg-cuadrante > div:nth-child(1),
 .pg-sec--crema .pg-cuadrante > div:nth-child(4) { background: var(--bg-sunken); }
