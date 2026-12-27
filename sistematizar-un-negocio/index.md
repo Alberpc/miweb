@@ -1,6 +1,6 @@
-# Por qué tu negocio depende de ti y no crece
+# Cómo sistematizar un negocio para que funcione sin ti
 
-Si tu negocio depende de ti y no crece, casi nunca es porque seas imprescindible: es porque está construido sobre ti —tu memoria, tus contactos, tus decisiones— y no sobre procesos. La salida no es trabajar más ni delegar a ciegas, sino sistematizar tus cuatro áreas clave, una a una, empezando por la que más te frena.
+Sistematizar un negocio es escribir cómo se hace cada tarea importante para que cualquiera la repita igual sin ti. Se hace por partes: eliges el área que más te frena, documentas el paso a paso, lo apoyas en una herramienta simple, formas al equipo y lo revisas cada mes. Si hoy tu negocio depende de ti, es porque está construido sobre ti y no sobre procesos.
 
 ## ¿Tienes un negocio o te has creado un trabajo?
 
@@ -47,6 +47,24 @@ Facturas que salen tarde, cobros que se olvidan, gastos que nadie controla. No e
 **4 de cada 4.** Las cuatro áreas comparten la misma cura: no es contratar ni comprar software, es **ordenar el proceso primero y automatizar después** lo que tenga reglas claras y se repita. (Diagnóstico inicial por áreas.)
 
 Un negocio que depende del dueño no tiene un problema de esfuerzo. Tiene un problema de diseño.
+
+## ¿Cómo se sistematiza un negocio, paso a paso?
+
+No hace falta software complejo ni parar el negocio un mes. Se hace por partes, en este orden:
+
+1. **Elige un área, no todo el negocio.** La que más te frena ahora mismo: casi siempre es la que más preguntas te genera al día. Si todo te parece urgente, empieza por la que toca dinero, como los cobros o el seguimiento de clientes.
+
+2. **Escribe el paso a paso de las tareas que se repiten.** Cómo se atiende una consulta nueva, cómo se cierra el día, qué se responde cuando alguien no paga. Frases cortas, en el orden real en que lo haces. Un documento compartido basta.
+
+3. **Apóyalo en una herramienta simple.** Una hoja de cálculo, una lista de tareas o un formulario. La herramienta sostiene el proceso; no lo sustituye.
+
+4. **Enséñaselo al equipo y deja que lo use sin ti.** Una sesión corta, y que la próxima vez que surja esa tarea la hagan siguiendo el documento, no preguntándote.
+
+5. **Revísalo cada mes.** Pregunta qué falla, corrige el documento y quita lo que nadie usa. Un proceso que no se revisa se queda viejo en tres meses.
+
+6. **Automatiza lo que tenga reglas claras.** Cuando el paso a paso ya funciona a mano, lo repetitivo (recordatorios, facturas, avisos) [se puede hacer solo](/automatizacion-procesos/). Antes no: automatizar un proceso que no existe solo acelera el lío.
+
+Cuando un área funciona sin ti, pasas a la siguiente. En un negocio de 2 a 15 personas, cada área suele llevar unas semanas.
 
 ## ¿Cómo sé si estoy listo para dar el paso?
 

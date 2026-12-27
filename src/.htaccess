@@ -15,6 +15,15 @@ RewriteRule ^(.*)$ https://albercabrera.com/$1 [L,R=301]
 # --- 14-nov-2026: la pagina de diseno web pasa de /diseno-web-pymes/ a /diseno-web/ (301) ---
 # Alberto quito "pymes" para no cerrar la oferta. Las URLs viejas (y el ancla #paquetes) siguen llegando.
 RewriteRule ^diseno-web-pymes/?$ /diseno-web/ [R=301,L]
+# Dic-2026: URLs alineadas con lo que se busca en Google (estudio de keywords). Cubren tambien el index.md gemelo.
+RewriteRule ^aeo-seo-ia-visibilidad(/.*)?$ /geo-seo/ [R=301,L]
+RewriteRule ^ley-ia-chatbot-negocio(/.*)?$ /ley-inteligencia-artificial/ [R=301,L]
+RewriteRule ^automatizar-inmobiliaria(/.*)?$ /ia-para-inmobiliarias/ [R=301,L]
+RewriteRule ^automatizar-asesoria(/.*)?$ /ia-para-asesorias/ [R=301,L]
+RewriteRule ^automatizar-leads-clinicas(/.*)?$ /ia-para-clinicas/ [R=301,L]
+RewriteRule ^negocio-depende-de-ti(/.*)?$ /sistematizar-un-negocio/ [R=301,L]
+RewriteRule ^sistematizar-negocio-local(/.*)?$ /sistematizar-un-negocio/ [R=301,L]
+RewriteRule ^sistematizar-centro-formacion(/.*)?$ /sistematizar-un-negocio/ [R=301,L]
 
 # --- Carpetas de trabajo que NO deben servirse ---------------------------
 # Desde que la web se compila con Eleventy, el repo lleva ademas la fuente

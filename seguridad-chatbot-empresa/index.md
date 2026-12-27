@@ -66,7 +66,7 @@ Uno de los filtros que probé servía para comprobar que la conversación no se 
 
 Lo quité. Prefiero una capa menos de seguridad que bloquear a un comprador real, y esa función la cubren otras piezas del sistema.
 
-Esto importa porque todo el mundo prueba los filtros con ataques y casi nadie los prueba con clientes. Yo verifiqué que pasaran sin problema frases normales: alguien con una clínica dental que pierde pacientes fuera de horario, alguien preguntando si esto sirve para una asesoría de cuatro personas, y alguien preguntando directamente si habla con una persona o con una IA —esa, además, hay que responderla siempre, porque [la ley obliga a decir que es una IA](/ley-ia-chatbot-negocio/).
+Esto importa porque todo el mundo prueba los filtros con ataques y casi nadie los prueba con clientes. Yo verifiqué que pasaran sin problema frases normales: alguien con una clínica dental que pierde pacientes fuera de horario, alguien preguntando si esto sirve para una asesoría de cuatro personas, y alguien preguntando directamente si habla con una persona o con una IA —esa, además, hay que responderla siempre, porque [la ley obliga a decir que es una IA](/ley-inteligencia-artificial/).
 
 Un filtro demasiado estricto no da ningún aviso. Simplemente, gente que iba a escribirte no lo hace. Es el fallo más caro precisamente porque es invisible.
 
@@ -100,7 +100,7 @@ Si vas a contratar un chatbot o un agente, estas preguntas separan a quien lo ha
 
 - **¿Cómo comprobamos que no bloquea a clientes buenos?** Si nunca se lo ha planteado, lo va a descubrir tu facturación.
 
-- **¿Quién responde si el bot dice algo que no debe?** Esto va en el contrato, y conviene leerlo junto a [lo que ya obliga el Reglamento europeo de IA](/ley-ia-chatbot-negocio/).
+- **¿Quién responde si el bot dice algo que no debe?** Esto va en el contrato, y conviene leerlo junto a [lo que ya obliga el Reglamento europeo de IA](/ley-inteligencia-artificial/).
 
 ## Si ya tienes uno funcionando
 
